@@ -2,4 +2,4 @@
 * [習題一](https://github.com/yumao57/sp110b/wiki/%E7%BF%92%E9%A1%8C%E4%B8%80)
 * [習題二](https://github.com/yumao57/sp110b/wiki/%E7%BF%92%E9%A1%8C%E4%BA%8C)
 ## 期中作業：繳交一份《程式專案+報告》
-* [Midterm Report]()
+* [Midterm Report](https://github.com/yumao57/sp110b/wiki/Midterm-Report)

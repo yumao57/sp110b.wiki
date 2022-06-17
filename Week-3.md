@@ -60,6 +60,6 @@ append([],Ys,Ys).
 append([X|Xs],Ys,[X|Zs]) :- append(Xs,Ys,Zs).
 ```
 * 資料來源 :   
-https://www.slideshare.net/ccckmit/7-73472909  
-https://www.slideshare.net/ccckmit/8-73472916  
-http://ccckmit.wikidot.com/semantics
+[系統程式 -- 第 7 章](https://www.slideshare.net/ccckmit/7-73472909)    
+[系統程式 -- 第 8 章](https://www.slideshare.net/ccckmit/8-73472916)    
+[高階語言的語義理論 (Semantics)](http://ccckmit.wikidot.com/semantics)

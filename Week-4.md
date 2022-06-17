@@ -13,5 +13,5 @@
 將中間碼轉換為組合語言輸出  
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/987266324659068958/unknown.png)
 
-* 資料參考:  
+* 資料來源:  
 https://www.slideshare.net/ccckmit/8-128033149

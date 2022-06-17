@@ -28,4 +28,4 @@ exit(0) cycle = 28793
 ```
 c6 在 Windows / Linux / MAC 中都可以執行，使用的精簡過的 C 語言語法
 * 資料來源:  
-https://github.com/ccc-c/c6/wiki
+[簡介 -- c6 編譯器](https://github.com/ccc-c/c6/wiki)

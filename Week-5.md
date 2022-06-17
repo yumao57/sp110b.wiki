@@ -1,0 +1,31 @@
+## C6 編譯器
+[c4](https://github.com/rswier/c4) 是 [Robert Swierczek](https://github.com/rswier/) 寫的一個小型 C 語言編譯器，全部 527 行的原始碼都在 [c4.c](https://github.com/rswier/c4/blob/master/c4.c) 裏 。
+
+c4 編譯完成後，會產生一種《機器碼》放在記憶體內，然後 [虛擬機](https://github.com/ccc-c/c6/wiki/vm) 會立刻執行該機器碼。
+
+在 c4 的基礎上，我們建構了 c6，加入了以下功能：  
+1. 為程式碼加入中文註解  
+2. 模組化，將虛擬機 vm 獨立出來
+3. 加入目的檔  
+可以用 -o 儲存目的檔
+可以用 -u 印出與 -r 執行目的檔
+4. 延伸虛擬機  
+加入 WRIT 指令做檔案寫入
+將字串 ADDR 從 IMM 獨立區分出來 (才能用不同格式列印，也比較好懂)
+
+## 以下是 c6 編譯器的用法，可以進行《自我編譯》:
+```
+$ gcc c6.c -o c6
+
+$ ./c6 test/hello.c
+hello, world
+exit(0) cycle = 9
+
+$ ./c6 c6.c test/hello.c
+hello, world
+exit(0) cycle = 9    
+exit(0) cycle = 28793
+```
+c6 在 Windows / Linux / MAC 中都可以執行，使用的精簡過的 C 語言語法
+* 資料來源:  
+https://github.com/ccc-c/c6/wiki

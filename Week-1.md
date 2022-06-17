@@ -27,6 +27,6 @@ g++ 跟 gcc 非常類似，預設的輸出也是 a.out 這個檔案
 如果在開發過程想要讓編譯器協助偵測問題，可以加上 -Wall 參數，讓編譯器顯示所有的警告訊息。
 而通常在開發與除錯的階段，都會使用 gdb 來除錯，所以也會加上 -g 參數（如果沒加的話，就無法用 gdb 除錯）。
 ```
-* 資料參考:  
+* 資料來源:  
 https://blog.gtwang.org/programming/gcc-comipler-basic-tutorial-examples/    
 https://ithelp.ithome.com.tw/articles/10257387?sc=pt

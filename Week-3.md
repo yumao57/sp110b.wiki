@@ -59,7 +59,7 @@ partition([],Y,[],[]).
 append([],Ys,Ys).
 append([X|Xs],Ys,[X|Zs]) :- append(Xs,Ys,Zs).
 ```
-* 資料參考 :   
+* 資料來源 :   
 https://www.slideshare.net/ccckmit/7-73472909  
 https://www.slideshare.net/ccckmit/8-73472916  
 http://ccckmit.wikidot.com/semantics

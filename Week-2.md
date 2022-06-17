@@ -27,4 +27,4 @@ ALU 可被想像成是CPU當中的小型處理器。
 * 堆疊指令  
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/987251877035012156/unknown.png)  
 * 資料來源:  
-https://www.slideshare.net/ccckmit/2-73472886 
+[系統程式 -- 第 2 章](https://www.slideshare.net/ccckmit/2-73472886) 

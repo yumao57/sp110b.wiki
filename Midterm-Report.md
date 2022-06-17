@@ -3,11 +3,11 @@
 1. 「-str」：開始臉部辨識
 2. 「-end」：結束臉部辨識
 3. 「缺曠查詢」：(尚未完善...)  
-![1](https://cdn.discordapp.com/attachments/929086423397707846/986177112140578896/unknown.png)
+![1](https://cdn.discordapp.com/attachments/929086423397707846/987288699857408041/unknown.png)
 ### 利用LBPH演算法訓練臉部模型程式碼  
-![1](https://cdn.discordapp.com/attachments/929086423397707846/986179772654710825/unknown.png)  
+![1](https://cdn.discordapp.com/attachments/929086423397707846/987288966321537114/unknown.png)  
 ### 建立臉部辨識系統程式碼  
-![1](https://cdn.discordapp.com/attachments/929086423397707846/986179830196346930/unknown.png)
+![1](https://cdn.discordapp.com/attachments/929086423397707846/987289325186191360/unknown.png)
 ## 設定Line Bot
 ### 讀取客戶端上傳的圖片  
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/986182718138241085/unknown.png)  
@@ -15,7 +15,7 @@
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/986184993380392980/unknown.png)  
 ## 成果展示
 ### 回傳訊息及圖片到本機端  
-![1](https://cdn.discordapp.com/attachments/929086423397707846/986183746610929754/unknown.png)     
+![1](https://cdn.discordapp.com/attachments/929086423397707846/987289706628804658/unknown.png)     
 ### 傳送圖片進行人臉辨識及給予回覆    
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/986184513090633778/unknown.png)  
 ## 結語

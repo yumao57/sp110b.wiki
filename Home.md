@@ -13,6 +13,6 @@
 * [Week 7](https://github.com/yumao57/sp110b/wiki/Week-7)
 * [Week 8](https://github.com/yumao57/sp110b/wiki/Week-8)
 * [Week 9](https://github.com/yumao57/sp110b/wiki/Week-9)
-* [Week 10]()
+* [Week 10](https://github.com/yumao57/sp110b/wiki/Week-10)
 * [Week 11]()
 * [Week 12~18]()

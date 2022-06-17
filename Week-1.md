@@ -28,5 +28,5 @@ g++ 跟 gcc 非常類似，預設的輸出也是 a.out 這個檔案
 而通常在開發與除錯的階段，都會使用 gdb 來除錯，所以也會加上 -g 參數（如果沒加的話，就無法用 gdb 除錯）。
 ```
 * 資料來源:  
-https://blog.gtwang.org/programming/gcc-comipler-basic-tutorial-examples/    
-https://ithelp.ithome.com.tw/articles/10257387?sc=pt
+[GCC 編譯器基本使用教學與範例](https://blog.gtwang.org/programming/gcc-comipler-basic-tutorial-examples/)    
+[由GCC了解C語言，學習筆記](https://ithelp.ithome.com.tw/articles/10257387?sc=pt)

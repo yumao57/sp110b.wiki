@@ -14,4 +14,4 @@
 ![1](https://cdn.discordapp.com/attachments/929086423397707846/987266324659068958/unknown.png)
 
 * 資料來源:  
-https://www.slideshare.net/ccckmit/8-128033149
+[系統程式 -- 第 8 章 編譯器](https://www.slideshare.net/ccckmit/8-128033149)
